@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.png" alt="Arthur Coupê, CTO na Next Business: sistemas de gestão em produção, com IA dentro" width="100%"></p>
+
 <h1 align="center">Arthur Coupê</h1>
 
 <p align="center">
