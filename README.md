@@ -56,5 +56,3 @@ Anthropic, Claude Academy: Building with the Claude API, Claude Platform 101, In
 ### Projetos públicos
 
 **[ai-agents-harness](https://github.com/ArthurCoupe/ai-agents-harness)**: Harness de engenharia para agentes de IA, com 24 agentes especialistas, hooks de limite com teste próprio, portões de verificação por perfil de projeto e revisão em duas passadas. Node puro, sem dependências, MIT.
-
-**[GestaoAgro](https://github.com/ArthurCoupe/GestaoAgro)**: Demonstração com dados fictícios de um ERP para agroindústria: DRE gerencial, caixa, orçamento, ciclo produtivo do lote e contaminação.
